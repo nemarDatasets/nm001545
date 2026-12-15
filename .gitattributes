@@ -1,0 +1,25 @@
+* annex.backend=MD5E
+* annex.largefiles=(largerthan=100kb) and (not (mimetype=text/*))
+*.html annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+*.bvec annex.largefiles=nothing
+*.bval annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
+*.eeg annex.largefiles=anything
+*.bdf annex.largefiles=anything
+*.edf annex.largefiles=anything
+*.fif annex.largefiles=anything
+*.gz annex.largefiles=anything
+*.set annex.largefiles=anything
+*.fdt annex.largefiles=anything
+*.dat annex.largefiles=anything
+*.nwb annex.largefiles=anything
+*.snirf annex.largefiles=anything
+derivatives/neuralreport/** annex.largefiles=nothing
+*.md annex.largefiles=nothing
+LICENSE* annex.largefiles=nothing

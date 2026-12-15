@@ -1,0 +1,11 @@
+{
+  "Name": "Resting-State EEG Dataset for Depression and Healthy Controls - NeuralReport",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "stg-w9-s18",
+      "Version": "1.0.0"
+    }
+  ]
+}

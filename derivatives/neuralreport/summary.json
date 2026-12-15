@@ -1,0 +1,8 @@
+{
+  "dataset_title": "Resting-State EEG Dataset for Depression and Healthy Controls",
+  "source_id": "10.5281/zenodo.16788548",
+  "source_url": "https://doi.org/10.5281/zenodo.16788548",
+  "recording_hours": 6.885714285714285,
+  "n_subjects": 25,
+  "builder_lane": "stg-w9-s18"
+}
