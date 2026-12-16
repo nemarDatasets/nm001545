@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Resting-State EEG Dataset for Depression and Healthy Controls",
+  "description": "A resting-state EEG dataset from 25 participants, comprising individuals with depression and healthy controls. Five-minute eyes-open and eyes-closed recordings were acquired at a hospital mental health department, totaling roughly 6.9 hours of data. The dataset has been converted to BIDS format with BrainVision files from a Zenodo deposit.",
+  "methods_description": "Five-minute eyes-open (EO) and eyes-closed (EC) resting-state EEG signals were recorded at the Mental Health and Diseases Department of Gülhane Training and Research Hospital. The protocol was approved by the Health Sciences University Scientific Research Ethics Committee. Recordings were converted to BrainVision BIDS format with physical units in µV.",
+  "license": "cc-by-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Farhad, Nassehi": {
       "orcid": "0000-0001-8231-4780",
@@ -13,6 +18,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Depression",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003863"
+    },
+    {
+      "term": "healthy controls"
+    },
+    {
+      "term": "eyes open"
+    },
+    {
+      "term": "eyes closed"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.16788548",
@@ -30,14 +60,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Resting-State EEG Dataset for Depression and Healthy Controls",
-  "license": "cc-by-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "76.95 GB (78658 files)"
   ],
@@ -50,29 +77,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset contains resting-state EEG recordings from individuals with depression and healthy controls (25 participants, about 6.9 hours in total). Each participant completed 5-minute eyes-open and eyes-closed resting-state recordings. The data were collected at a hospital mental health department and converted to BIDS in BrainVision format from a Zenodo deposit.",
-  "methods_description": "5-minute eyes-open (EO) and eyes-closed (EC) resting-state EEG signals were recorded at the Mental Health and Diseases Department of Gülhane Training and Research Hospital. The protocol was approved by the Health Sciences University Scientific Research Ethics Committee (Decision File Number: 2022-366).",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "Depression",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003863"
-    },
-    {
-      "term": "eyes open"
-    },
-    {
-      "term": "eyes closed"
-    },
-    {
-      "term": "healthy controls"
-    }
-  ],
-  "source_hash": "c6449df10d7d142bdf025906ab4fa12d69dac0ec6c13e092c30e53d7aa099e39"
+  "source_hash": "74b5d082f5abaec8c9d52d760682e59720c56c3c843515b2f14011a6005ca3c5"
 }
