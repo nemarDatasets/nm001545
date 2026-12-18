@@ -1,5 +1,6 @@
-1.0.1 2026-12-16
+1.0.1 2026-12-18
   - Added verbatim LICENSE file matching dataset_description.json (cc-by-4.0).
 
 1.0.0 2026-12-15
   - Initial BIDS import from 10.5281/zenodo.16788548 (https://doi.org/10.5281/zenodo.16788548).
+  - Documented 25-participant subset vs 47-participant Zenodo source and absence of group column in README.

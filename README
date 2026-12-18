@@ -19,3 +19,7 @@ SourceDatasets points to exact versioned DOI/URL: 10.5281/zenodo.16788548 / http
 - Native and convertible neuro recordings (EDF/BDF/BrainVision/SET/FIF/CNT/GDF/SNIRF/XDF and MAT/CSV/NPY/H5 waveform matrices) converted to BrainVision BIDS with physical units µV and documented sampling frequency.
 - Total subjects: 25
 - Hours: 6.8857 h
+
+## Cohort and Subset
+
+The upstream Zenodo archive (doi:10.5281/zenodo.16788548) describes 22 participants with depression and 25 healthy controls. This BIDS conversion contains 25 participants (`sub-01` through `sub-25`, corresponding to the 25-participant subset); the remaining 22 participants from the source archive were omitted. Because original source participant identifiers were not preserved in `participants.tsv`, group labels are not carried over to avoid guessing.
