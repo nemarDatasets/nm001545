@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-State EEG Dataset for Depression and Healthy Controls",
-  "description": "Resting-state EEG recordings of 5-minute eyes-open and eyes-closed conditions, collected at the Mental Health and Diseases Department of Gülhane Training and Research Hospital. The upstream archive compares participants with depression and healthy controls. This BIDS conversion contains a 25-participant subset, totalling about 6.9 hours of recordings in BrainVision format.",
-  "methods_description": "5-minute eyes-open and eyes-closed resting-state EEG signals were recorded at the Mental Health and Diseases Department of Gülhane Training and Research Hospital. The protocol was approved by the Health Sciences University Scientific Research Ethics Committee. Source recordings were converted to BrainVision BIDS with physical units in µV.",
-  "license": "cc-by-4.0",
+  "description": "A BIDS-formatted subset of a resting-state EEG dataset comparing individuals with depression and healthy controls. It contains 25 single-session BrainVision recordings with 23 EEG channels sampled at 200 Hz, totaling about 2.41 hours. The recordings were converted from a Zenodo source archive of MATLAB files with eyes-open and eyes-closed conditions. The group and condition labels for individual recordings are not included.",
+  "methods_description": "Source MATLAB arrays (23 channels by samples) were recorded at 200 Hz and converted to BrainVision format with pybv 0.8.1 (IEEE_FLOAT_32, multiplexed, 0.1 µV resolution). The source record describes 5-minute eyes-open and eyes-closed resting-state recordings. The converted recordings are 5.4 to 6.9 minutes long. No resampling or software filtering was applied in the conversion.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Farhad, Nassehi": {
@@ -31,13 +31,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003863"
     },
     {
+      "term": "healthy controls"
+    },
+    {
       "term": "eyes open"
     },
     {
       "term": "eyes closed"
-    },
-    {
-      "term": "healthy controls"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dcf433bde141e36067a7651646dbd6ca1e2c8840e0037a860014933a49ec4e19"
+  "source_hash": "acd83e989f29af9cf8129c32f3bf181e472aaebee3daba23459b307e1be586a6"
 }
