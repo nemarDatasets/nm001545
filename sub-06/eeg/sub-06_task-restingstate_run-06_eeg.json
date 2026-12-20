@@ -1,5 +1,5 @@
 {
-  "SamplingFrequency": 70.0,
+  "SamplingFrequency": 200.0,
   "TaskName": "restingstate",
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",

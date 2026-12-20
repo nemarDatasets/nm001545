@@ -1,6 +1,13 @@
-1.0.1 2026-12-18
+1.0.2	2026-12-20
+  - Corrected SamplingFrequency from 70 Hz to 200 Hz: BrainVision headers now set SamplingInterval=5000 microseconds and *_eeg.json sidecars set SamplingFrequency 200.0. 70 Hz was the upper filter cutoff.
+  - Corrected total duration to 2.41 h (1,735,200 samples at 200 Hz); previous 6.8857 h was computed at 70 Hz.
+  - Normalised License to CC-BY-4.0 and replaced the abridged LICENSE with the official NEMAR CC-BY-4.0 text.
+  - Removed HTML markup from EthicsApprovals.
+  - Rewrote README: subset composition at aggregate level, marker status, conversion details, file layout.
+
+1.0.1	2026-12-18
   - Added verbatim LICENSE file matching dataset_description.json (cc-by-4.0).
 
-1.0.0 2026-12-15
+1.0.0	2026-12-15
   - Initial BIDS import from 10.5281/zenodo.16788548 (https://doi.org/10.5281/zenodo.16788548).
   - Documented 25-participant subset vs 47-participant Zenodo source and absence of group column in README.

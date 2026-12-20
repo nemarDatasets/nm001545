@@ -2,7 +2,7 @@
   "Name": "Resting-State EEG Dataset for Depression and Healthy Controls",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
-  "License": "cc-by-4.0",
+  "License": "CC-BY-4.0",
   "Authors": [
     "Farhad, Nassehi"
   ],
@@ -19,7 +19,7 @@
     }
   ],
   "EthicsApprovals": [
-    "The experimental protocol was approved by the Health Sciences University Scientific Research Ethics Committee (Decision File Number: 2022-366).&nbsp;</span></p>\n<p><span>5-minute EO and EC resting state EEG signals were recorded at the Mental Health and Diseases Department of G&uuml;lhane Training and Research Hospital."
+    "The experimental protocol was approved by the Health Sciences University Scientific Research Ethics Committee (Decision File Number: 2022-366)."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
