@@ -21,5 +21,6 @@
   "EthicsApprovals": [
     "The experimental protocol was approved by the Health Sciences University Scientific Research Ethics Committee (Decision File Number: 2022-366)."
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001545"
 }
